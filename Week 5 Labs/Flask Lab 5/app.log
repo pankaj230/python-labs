@@ -1,0 +1,16 @@
+2026-02-17 14:11:03,523 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-17 14:11:03,524 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-17 14:11:14,317 [WARNING] 404 Not Found: /contact
+2026-02-17 14:11:14,336 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:14] "[33mGET /contact HTTP/1.1[0m" 404 -
+2026-02-17 14:11:14,368 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:14] "GET /static/styles.css HTTP/1.1" 200 -
+2026-02-17 14:11:14,368 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:14] "GET /static/images/3.jpg HTTP/1.1" 200 -
+2026-02-17 14:11:21,951 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:21] "GET / HTTP/1.1" 200 -
+2026-02-17 14:11:21,979 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:21] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2026-02-17 14:11:21,979 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:21] "GET /static/images/1.jpg HTTP/1.1" 200 -
+2026-02-17 14:11:39,088 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:39] "GET /register HTTP/1.1" 200 -
+2026-02-17 14:11:39,111 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:39] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2026-02-17 14:11:45,722 [WARNING] Validation failed: Email format is invalid.
+2026-02-17 14:11:45,726 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:45] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-02-17 14:11:45,732 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:45] "GET /register HTTP/1.1" 200 -
+2026-02-17 14:11:45,751 [INFO] 127.0.0.1 - - [17/Feb/2026 14:11:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
